@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.tonecurve.equalizer</string>
+    <key>CFBundleIconFile</key><string>ToneCurve.icns</string>
+    <key>CFBundleName</key><string>ToneCurve</string>
+    <key>CFBundleExecutable</key><string>ToneCurve</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>6</string>
+    <key>CFBundleShortVersionString</key><string>0.3.3</string>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>ToneCurve processes system audio locally and plays it back through your selected output.</string>
+</dict>
+</plist>
